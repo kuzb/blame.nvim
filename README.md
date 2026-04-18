@@ -5,7 +5,7 @@ Show git blame for the current line in a small floating popup.
 ## Features
 
 - Show commit hash, author, date and commit message body for the current line using `git blame` and `git show`.
-- Lightweight, non‑modal floating popup that closes when you move the cursor or leave the buffer.
+- Lightweight, non‑modal floating popup that closes when you move the cursor or leave the buffer/window.
 
 ## Installation
 
@@ -28,7 +28,7 @@ use {
 ## Usage
 
 - Move the cursor to the line you want to inspect and run `:lua require('blame').open()`.
-- The popup displays the commit info for that line. Close it with `q`, `<Esc>`, or `<CR>`. It also closes automatically when you move the cursor or leave the buffer.
+- The popup displays the commit info for that line. Close it with `q`, `<Esc>`, or `<CR>`. It also closes automatically when you move the cursor or leave the buffer/window.
 
 ## Configuration
 
